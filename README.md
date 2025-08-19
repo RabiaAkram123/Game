@@ -1,5 +1,5 @@
-# Game
-digitle watch by using python
+
+Digital watch by using python
 # 🕒 Digital Watch
 
 A simple digital clock application built with Python using the **Tkinter** GUI library and optionally **OpenCV** for visual rendering.
